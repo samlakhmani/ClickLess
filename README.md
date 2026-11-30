@@ -1,0 +1,25 @@
+# ClickLess
+
+A small Mac menu-bar app that shows the keyboard shortcut for the menu item you just clicked.
+
+This repository holds the downloads only. It does not contain the source code.
+
+## Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/samlakhmani/ClickLess-releases/main/install.sh | bash
+```
+
+The script downloads the latest release, checks its SHA-256 checksum, and puts `ClickLess.app` in `/Applications`.
+Read the script first if you like: [install.sh](install.sh).
+
+By installing or using ClickLess you agree to the [EULA](EULA.txt). The app shows it on first launch and will not run until you accept.
+
+## What ClickLess sends
+
+Once a day ClickLess sends anonymous usage numbers (counts and error codes, never what you clicked or saw) and checks for a newer prompt.
+Settings, then "What ClickLess sends", shows today's file. Details are in section 4 of the EULA.
+
+## Manual install
+
+Download `ClickLess.zip` from [Releases](../../releases), check it against `SHA256SUMS` (`shasum -a 256 ClickLess.zip`), unzip, and drag `ClickLess.app` to Applications.
