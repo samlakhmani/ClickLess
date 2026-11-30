@@ -2,11 +2,11 @@
 # Installs the latest ClickLess release into /Applications.
 set -euo pipefail
 
-BASE="https://github.com/samlakhmani/ClickLess-releases/releases/latest/download"
+BASE="https://github.com/samlakhmani/ClickLess/releases/latest/download"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-echo "ClickLess: by installing you agree to the EULA: https://github.com/samlakhmani/ClickLess-releases/blob/main/EULA.txt"
+echo "ClickLess: by installing you agree to the EULA: https://github.com/samlakhmani/ClickLess/blob/main/EULA.txt"
 
 curl -fsSL "$BASE/ClickLess.zip" -o "$TMP/ClickLess.zip"
 curl -fsSL "$BASE/SHA256SUMS" -o "$TMP/SHA256SUMS"

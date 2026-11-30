@@ -7,7 +7,7 @@ This repository holds the downloads only. It does not contain the source code.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/samlakhmani/ClickLess-releases/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/samlakhmani/ClickLess/main/install.sh | bash
 ```
 
 The script downloads the latest release, checks its SHA-256 checksum, and puts `ClickLess.app` in `/Applications`.
