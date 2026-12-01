@@ -4,6 +4,10 @@ A small Mac menu-bar app that shows the keyboard shortcut for the menu item you 
 
 This repository holds the downloads only. It does not contain the source code.
 
+## Requirements
+
+A Mac with Apple silicon (M1 or newer) and macOS 14 or newer, plus Accessibility permission. The smarter search (extra phrases for each menu command) also needs macOS 26 and Apple Intelligence turned on: you install Apple's on-device model through macOS, not through ClickLess. Without it everything else still works. Full list: [REQUIREMENTS.md](REQUIREMENTS.md).
+
 ## Install
 
 ```bash
@@ -18,7 +22,7 @@ By installing or using ClickLess you agree to the [EULA](EULA.txt). The app show
 ## What ClickLess sends
 
 Once a day ClickLess sends anonymous usage numbers (counts and error codes, never what you clicked or saw) and checks for a newer prompt.
-Settings, then "What ClickLess sends", shows today's file. Details are in section 4 of the EULA.
+Details are in section 4 of the EULA.
 
 ## Manual install
 

@@ -19,11 +19,11 @@ By installing or using ClickLess (the "Software"), you agree to these terms. If 
 4. PRIVACY
    ClickLess needs the macOS Accessibility permission, which you can revoke at any time. What it keeps for you (menu item titles you clicked, their app, and counts) stays in ~/Library/Application Support/ClickLess/ on your Mac. Typed text is never stored.
 
-   Once a day ClickLess sends the owner a small file of numbers: a random install ID, the ClickLess and macOS versions, the date, how often each step answered a click, how often it stayed silent, counts of phrase runs and shortcut captures, thumbs up and down totals, and fixed error codes. You can see today's file in Settings before it is sent. Menu names, shortcut names, window titles, typed text, file paths, your name and your email are never sent. Sending is part of using ClickLess and cannot be turned off. Like any web request, the upload shows the server the IP address it comes from.
+   Once a day ClickLess sends the owner a small file of numbers: a random install ID, the ClickLess and macOS versions, the date, how often each step answered a click, how often it stayed silent, counts of phrase runs and shortcut captures, thumbs up and down totals, and fixed error codes. Menu names, shortcut names, window titles, typed text, file paths, your name and your email are never sent. Sending is part of using ClickLess and cannot be turned off. Like any web request, the upload shows the server the IP address it comes from.
 
    Once a day ClickLess also asks for a newer search prompt. Like the upload, this is a normal web request, so the server sees your IP address. Nothing else about you is sent. A prompt is used only if the owner signed it.
 
-   Files are kept until you ask for them to be deleted. To ask, write to the owner and quote your install ID from Settings. "Reset install ID" starts a new one.
+   Files are kept until you ask for them to be deleted. To ask, write to the owner and quote your install ID from Settings.
 
 5. THIRD-PARTY COMPONENTS
    ClickLess includes the all-MiniLM-L6-v2 model, which is licensed under the Apache License 2.0. It stays under that license, which does not apply to the rest of the Software. See the "Licenses" folder inside the app.
