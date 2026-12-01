@@ -21,6 +21,15 @@ ClickLess can also write other ways to say each menu command ("play in random or
 
 **You install the model through Apple, not through ClickLess.** ClickLess does not download or bundle any language model for this. When you turn on Apple Intelligence, macOS downloads Apple's on-device model itself. ClickLess only uses it once macOS reports it as ready, and everything it writes stays on your Mac.
 
+### How to install Apple's on-device model
+
+1. Update to macOS 26 (System Settings › General › Software Update).
+2. Open System Settings › **Apple Intelligence & Siri** and turn on **Apple Intelligence**. If you are asked, set your Mac's language and region to ones Apple Intelligence supports.
+3. Wait while macOS downloads the model. It can take a while and needs free disk space and an internet connection. The same screen shows when it is finished. Leave the Mac plugged in and awake if it seems stuck.
+4. Quit and reopen ClickLess. Once macOS reports the model as ready, ClickLess writes the extra phrases in the background (the first run over all your apps' menus can take a while).
+
+If Apple Intelligence does not appear in System Settings, your Mac, language or region is not supported yet. ClickLess then keeps working without the extra phrases.
+
 If the model is missing, not ready yet, or Apple Intelligence is off, ClickLess still works: shortcut hints and search by menu names are unchanged. Only the extra phrases are skipped.
 
 ## Privacy
