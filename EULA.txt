@@ -2,8 +2,7 @@ ClickLess — End User License Agreement
 
 Copyright (c) 2026 Samriddh Lakhmani. All rights reserved.
 
-By installing or using ClickLess (the "Software"), you agree to these terms.
-If you do not agree, do not use it.
+By installing or using ClickLess (the "Software"), you agree to these terms. If you do not agree, do not use it.
 
 1. YOU MAY
    Use the Software on Macs that you own or control, for your own use.
@@ -11,52 +10,31 @@ If you do not agree, do not use it.
 2. YOU MAY NOT
    a. copy, share, upload, sell, rent, lend or otherwise distribute the Software;
    b. modify it, or build anything else from it;
-   c. reverse engineer, decompile or disassemble it, or try to extract its code
-      or data, except where the law allows this despite this agreement;
+   c. reverse engineer, decompile or disassemble it, or try to extract its code or data, except where the law allows this despite this agreement;
    d. remove any copyright or license notice.
 
 3. OWNERSHIP
-   The Software is licensed to you, not sold. All rights not stated here stay
-   with Samriddh Lakhmani.
+   The Software is licensed to you, not sold. All rights not stated here stay with Samriddh Lakhmani.
 
 4. PRIVACY
-   ClickLess needs the macOS Accessibility permission, which you can revoke at
-   any time. What it keeps for you (menu item titles you clicked, their app,
-   and counts) stays in ~/Library/Application Support/ClickLess/ on your Mac.
-   Typed text is never stored.
+   ClickLess needs the macOS Accessibility permission, which you can revoke at any time. What it keeps for you (menu item titles you clicked, their app, and counts) stays in ~/Library/Application Support/ClickLess/ on your Mac. Typed text is never stored.
 
-   Once a day ClickLess sends the owner a small file of numbers: a random
-   install ID, the ClickLess and macOS versions, the date, how often each step
-   answered a click, how often it stayed silent, counts of phrase runs and
-   shortcut captures, thumbs up and down totals, and fixed error codes. You can
-   see today's file in Settings before it is sent. Menu names, shortcut names,
-   window titles, typed text, file paths, your name and your email are never
-   sent. Sending is part of using ClickLess and cannot be turned off. Like any
-   web request, the upload shows the server the IP address it comes from.
+   Once a day ClickLess sends the owner a small file of numbers: a random install ID, the ClickLess and macOS versions, the date, how often each step answered a click, how often it stayed silent, counts of phrase runs and shortcut captures, thumbs up and down totals, and fixed error codes. You can see today's file in Settings before it is sent. Menu names, shortcut names, window titles, typed text, file paths, your name and your email are never sent. Sending is part of using ClickLess and cannot be turned off. Like any web request, the upload shows the server the IP address it comes from.
 
-   Once a day ClickLess also asks for a newer search prompt. Like the upload,
-   this is a normal web request, so the server sees your IP address. Nothing
-   else about you is sent. A prompt is used only if the owner signed it.
+   Once a day ClickLess also asks for a newer search prompt. Like the upload, this is a normal web request, so the server sees your IP address. Nothing else about you is sent. A prompt is used only if the owner signed it.
 
-   Files are kept until you ask for them to be deleted. To ask, write to the
-   owner and quote your install ID from Settings. "Reset install ID" starts a
-   new one.
+   Files are kept until you ask for them to be deleted. To ask, write to the owner and quote your install ID from Settings. "Reset install ID" starts a new one.
 
 5. THIRD-PARTY COMPONENTS
-   ClickLess includes the all-MiniLM-L6-v2 model, which is licensed under the
-   Apache License 2.0. It stays under that license, which does not apply to the
-   rest of the Software. See the "Licenses" folder inside the app.
+   ClickLess includes the all-MiniLM-L6-v2 model, which is licensed under the Apache License 2.0. It stays under that license, which does not apply to the rest of the Software. See the "Licenses" folder inside the app.
 
 6. NO WARRANTY
-   The Software is provided "AS IS", without warranty of any kind. Shortcut
-   suggestions may be wrong.
+   The Software is provided "AS IS", without warranty of any kind. Shortcut suggestions may be wrong.
 
 7. LIMIT OF LIABILITY
-   To the extent the law allows, the owner is not liable for any damages arising
-   from use of the Software.
+   To the extent the law allows, the owner is not liable for any damages arising from use of the Software.
 
 8. ENDING
-   This agreement ends automatically if you break it. Then you must delete all
-   copies of the Software.
+   This agreement ends automatically if you break it. Then you must delete all copies of the Software.
 
 Nothing here limits any rights you have by law that cannot be waived.
