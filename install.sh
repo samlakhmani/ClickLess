@@ -8,7 +8,8 @@ trap 'rm -rf "$TMP"' EXIT
 
 echo "ClickLess: by installing you agree to the EULA: https://github.com/samlakhmani/ClickLess/blob/main/EULA.txt"
 
-curl -fsSL "$BASE/ClickLess.zip" -o "$TMP/ClickLess.zip"
+echo "Downloading ClickLess (about 43 MB)..."
+curl -fL --progress-bar "$BASE/ClickLess.zip" -o "$TMP/ClickLess.zip"
 curl -fsSL "$BASE/SHA256SUMS" -o "$TMP/SHA256SUMS"
 
 expected="$(awk '$2 == "ClickLess.zip" {print $1}' "$TMP/SHA256SUMS")"
@@ -18,10 +19,16 @@ if [ -z "$expected" ] || [ "$expected" != "$actual" ]; then
   exit 1
 fi
 
+echo "Installing..."
 unzip -q "$TMP/ClickLess.zip" -d "$TMP/out"
 [ -d "$TMP/out/ClickLess.app" ] || { echo "ClickLess.app not found in the download." >&2; exit 1; }
 
-osascript -e 'tell application "ClickLess" to quit' >/dev/null 2>&1 || true
+# Quit a running copy. Done by process name, because asking AppleScript for an
+# app that is not installed can pop up a "Where is ClickLess?" dialog and hang.
+if pgrep -x ClickLess >/dev/null 2>&1; then
+  pkill -x ClickLess || true
+  sleep 1
+fi
 rm -rf /Applications/ClickLess.app
 ditto "$TMP/out/ClickLess.app" /Applications/ClickLess.app
 
