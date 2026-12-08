@@ -20,7 +20,8 @@ if [ -z "$expected" ] || [ "$expected" != "$actual" ]; then
 fi
 
 echo "Installing..."
-unzip -q "$TMP/ClickLess.zip" -d "$TMP/out"
+# ditto, not unzip: unzip leaves "._" files that break the app's signature.
+ditto -x -k "$TMP/ClickLess.zip" "$TMP/out"
 [ -d "$TMP/out/ClickLess.app" ] || { echo "ClickLess.app not found in the download." >&2; exit 1; }
 
 # Quit a running copy. Done by process name, because asking AppleScript for an
