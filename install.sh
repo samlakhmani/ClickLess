@@ -3,14 +3,16 @@
 set -euo pipefail
 
 BASE="https://github.com/samlakhmani/ClickLess/releases/latest/download"
+# HTTP/1.1 and retries: some networks and VPNs break HTTP/2 downloads ("curl: (16) Error in the HTTP2 framing layer").
+CURL="curl --http1.1 --retry 3 --retry-delay 2"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 echo "ClickLess: by installing you agree to the EULA: https://github.com/samlakhmani/ClickLess/blob/main/EULA.txt"
 
 echo "Downloading ClickLess (about 43 MB)..."
-curl -fL --progress-bar "$BASE/ClickLess.zip" -o "$TMP/ClickLess.zip"
-curl -fsSL "$BASE/SHA256SUMS" -o "$TMP/SHA256SUMS"
+$CURL -fL --progress-bar "$BASE/ClickLess.zip" -o "$TMP/ClickLess.zip"
+$CURL -fsSL "$BASE/SHA256SUMS" -o "$TMP/SHA256SUMS"
 
 expected="$(awk '$2 == "ClickLess.zip" {print $1}' "$TMP/SHA256SUMS")"
 actual="$(shasum -a 256 "$TMP/ClickLess.zip" | awk '{print $1}')"

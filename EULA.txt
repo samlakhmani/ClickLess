@@ -21,6 +21,8 @@ By installing or using ClickLess (the "Software"), you agree to these terms. If 
 
    Once a day ClickLess sends the owner a small file of numbers: a random install ID, the ClickLess and macOS versions, the date, how often each step answered a click, how often it stayed silent, counts of phrase runs and shortcut captures, thumbs up and down totals, and fixed error codes. Menu names, shortcut names, window titles, typed text, file paths, your name and your email are never sent. Sending is part of using ClickLess and cannot be turned off. Like any web request, the upload shows the server the IP address it comes from.
 
+   The same file also counts how the shortcut search panel is used, for each app (named by its app identifier, such as com.apple.Safari) and for each day: how often the panel was opened, how many searches were made, whether a command was found and how far down the list it was, and whether the on-device model was used. These are counts only. What you type in the panel and the names of the commands it shows are never sent.
+
    Once a day ClickLess also asks for a newer search prompt. Like the upload, this is a normal web request, so the server sees your IP address. Nothing else about you is sent. A prompt is used only if the owner signed it.
 
    Files are kept until you ask for them to be deleted. To ask, write to the owner and quote your install ID from Settings.

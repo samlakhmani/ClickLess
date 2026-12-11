@@ -11,7 +11,7 @@ A Mac with Apple silicon (M1 or newer) and macOS 14 or newer, plus Accessibility
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/samlakhmani/ClickLess/main/install.sh | bash
+curl -fsSL --http1.1 --retry 3 https://raw.githubusercontent.com/samlakhmani/ClickLess/main/install.sh | bash
 ```
 
 The script downloads the latest release, checks its SHA-256 checksum, and puts `ClickLess.app` in `/Applications`.
@@ -21,7 +21,7 @@ By installing or using ClickLess you agree to the [EULA](EULA.txt). The app show
 
 ## What ClickLess sends
 
-Once a day ClickLess sends anonymous usage numbers (counts and error codes, never what you clicked or saw) and checks for a newer prompt.
+Once a day ClickLess sends anonymous usage numbers (counts and error codes, including how the shortcut search panel is used, never what you clicked, saw or typed) and checks for a newer prompt.
 Details are in section 4 of the EULA.
 
 ## Manual install
